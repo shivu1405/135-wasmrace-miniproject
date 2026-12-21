@@ -47,35 +47,35 @@ The event sequence studied is **Start -> Revoke -> Complete -> Deliver**.
 A Python reference simulator generates and judges scenarios. Two Rust executors run the same logic on
 Wasmtime: a synchronous replay and an asynchronous sweep. A comparator ties the two sides together.
 
-![System architecture](docs/images/architecture.png)
+![System architecture](img/architecture.png)
 
 ### Data flow
 
-![DFD level 0](docs/images/dfd-level0.png)
+![DFD level 0](img/dfd-level0.png)
 
-![DFD level 1](docs/images/dfd-level1.png)
+![DFD level 1](img/dfd-level1.png)
 
 ### Use cases
 
-![Use case diagram](docs/images/use-case.png)
+![Use case diagram](img/use-case.png)
 
 ### Class diagram
 
-![Class diagram](docs/images/class-diagram.png)
+![Class diagram](img/class-diagram.png)
 
 ### Sequence of one asynchronous run
 
-![Sequence diagram](docs/images/sequence-diagram.png)
+![Sequence diagram](img/sequence-diagram.png)
 
 ### Flowcharts
 
-![Replay flowchart](docs/images/flowchart-replay.png)
+![Replay flowchart](img/flowchart-replay.png)
 
-![Async sweep flowchart](docs/images/flowchart-async.png)
+![Async sweep flowchart](img/flowchart-async.png)
 
 ### Result data model
 
-![ER diagram](docs/images/er-diagram.png)
+![ER diagram](img/er-diagram.png)
 
 ## Requirements
 
@@ -127,7 +127,7 @@ scripts\run_all.bat
 
 Example console output (illustrative layout):
 
-![Console output](docs/images/console.png)
+![Console output](img/console.png)
 
 ## Output
 
@@ -151,7 +151,7 @@ Example console output (illustrative layout):
 | Completion | 31 | 0 | 0 | 10 | 20 |
 | Epoch-based | 11 | 20 | 0 | 10 | 0 |
 
-![Policy trade-off](docs/images/policy-tradeoff.png)
+![Policy trade-off](img/policy-tradeoff.png)
 
 ### 3. Fault detection
 
@@ -162,7 +162,7 @@ Example console output (illustrative layout):
 | `no_epoch_bump` | 20 | 20 | 0 |
 | `effect_on_cancel` | 0 | 0 | 10 |
 
-![Fault detection](docs/images/fault-detection.png)
+![Fault detection](img/fault-detection.png)
 
 `effect_on_cancel` leaves every outcome correct. Only the side-effect log shows the ten effects that happened
 after revocation, so an outcome-only check would report that run set as clean.
