@@ -115,7 +115,7 @@ revocation, and models external side effects as logged events rather than real I
 
 ## Authors
 
-Developed by [Student 1 Name] and [Student 2 Name], [Department, Institution].
+Developed by Shivasri S [212224220098] and Yashaswini S [2122242200123], [Department, Institution].
 
 ## Licence
 
