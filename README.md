@@ -27,7 +27,7 @@ WasmRace treats three events as separate observables:
 
 The event sequence studied is **Start -> Revoke -> Complete -> Deliver**.
 
-![Event sequence](docs/images/event-sequence.png)
+![Event sequence](img/event-sequence.png)
 
 ## Features
 
