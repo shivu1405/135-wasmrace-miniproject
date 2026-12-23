@@ -200,10 +200,11 @@ wasmrace/
 
 ## Authors
 
-Developed by 
-**Shivasri S(212224220098)** 
-**Yashaswini S(212224220123)**
-Information Technology , Saveetha Engineering College.
+Yashaswini S  
+Dept. of Information Technology, Saveetha Engineering College
+
+Shivasri S  
+Dept. of Information Technology, Saveetha Engineering College
 
 ## References
 
